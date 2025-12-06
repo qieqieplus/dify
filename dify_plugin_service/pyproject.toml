@@ -1,0 +1,22 @@
+[project]
+name = "dify_plugin_service"
+version = "0.1.0"
+description = "A standalone client for interacting with a Dify plugin daemon."
+authors = [{ name = "Jules", email = "jules@example.com" }]
+requires-python = ">=3.9"
+dependencies = [
+    "httpx",
+    "pydantic",
+    "yarl",
+    "packaging",
+]
+
+[project.urls]
+Homepage = "https://github.com/langgenius/dify"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
